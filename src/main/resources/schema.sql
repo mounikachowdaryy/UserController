@@ -1,0 +1,5 @@
+CREATE TABLE USERS (
+    id INT PRIMARY KEY,
+    name VARCHAR(100),
+    mail VARCHAR(100)
+);
